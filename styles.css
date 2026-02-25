@@ -1,0 +1,89 @@
+body > div {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 1fr;
+    gap: 5px;
+    width: 100%;
+}
+
+.container div {
+    border: 2px solid black;
+}
+
+.container > div {
+  display: contents;
+}
+
+.id {
+    background-color: yellow;
+}
+
+
+body > div > .id {
+    grid-column: 1 / -1;
+}
+
+
+body > div > div:nth-child(2) > span:first-child {
+    grid-column: 2;
+}
+
+
+body > div > div:nth-child(2) > span#id {
+    grid-column: 3;
+}
+
+
+body > div > div:nth-child(2) > span.class {
+    grid-column: 4;
+    font-style: italic;
+}
+
+
+body > div > div:nth-child(3) > span {
+    grid-column: 4;  
+}
+
+
+body > div > div:nth-child(3) > div.id {
+    grid-column: 2;
+    background-color: yellow;
+}
+
+body > div > div:nth-child(3) > div#class {
+    grid-column: 3;
+}
+
+#H {
+    width: 33%;
+    margin: 0 auto;
+    text-align: right;
+    grid-column: 2 / 4;
+}
+
+.class {
+    font-style: italic;
+}
+
+div, span {
+    border: 2px solid black;
+}
+
+* {
+    font-family: "Comic Sans MS";
+    
+}
+
+#id{
+    grid-column:1;
+    grid-row:2;
+}
+
+span.class{
+    grid-column:10;
+    grid-row:8;
+}
+
+span first-child{
+    grid-column:2;
+    grid-row:2;
+}
